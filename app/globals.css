@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-bg: var(--bg);
+  --color-bg2: var(--bg2);
+  --color-bg3: var(--bg3);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-border-c1: var(--border-c1);
+  --color-border-c2: var(--border-c2);
+  --color-c1: var(--c1);
+  --color-c1-light: var(--c1-light);
+  --color-c1-dim: var(--c1-dim);
+  --color-c2: var(--c2);
+  --color-c2-light: var(--c2-light);
+  --color-c2-dim: var(--c2-dim);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+}
+
+:root {
+  --c1: #D86609;
+  --c1-light: #F27C17;
+  --c1-dim: rgba(216, 102, 9, 0.12);
+  --c2: #1A6B7C;
+  --c2-light: #248B9E;
+  --c2-dim: rgba(26, 107, 124, 0.12);
+  --bg: #080C0F;
+  --bg2: #0D1318;
+  --bg3: #111C22;
+  --surface: #162028;
+  --border: rgba(255, 255, 255, 0.06);
+  --border-c1: rgba(216, 102, 9, 0.25);
+  --border-c2: rgba(26, 107, 124, 0.30);
+  --text: #E8EDF0;
+  --muted: #5A7080;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display), sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.stagger-parent > * {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Custom Cursor default hidden on mobile */
+@media (pointer: coarse) {
+  #custom-cursor-dot, #custom-cursor-ring {
+    display: none !important;
+  }
+}

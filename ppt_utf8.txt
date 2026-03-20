@@ -1,0 +1,251 @@
+﻿--- PPT CONTENT ---
+
+[slide2.xml]
+- About Us
+- Team
+
+[slide4.xml]
+- Our Vision : Robust, Reliable Design Engineering
+- Our Mission :
+- To design and develop innovative automation systems that improve productivity and precision.
+- To integrate mechanical, electrical, and digital technologies into seamless industrial solutions.
+- To nurture a culture of continuous improvement, collaboration, and quality excellence.
+- To contribute to Indias journey toward advanced and sustainable manufacturing.
+- Established. in 2025, by veterans with an average experience of 20+ years
+- Our Products :
+- Special Purpose Machines
+- FPGA based control systems
+- Industrial 4.0 Sensors and Systems
+
+[slide5.xml]
+- VERTICALS
+
+[slide6.xml]
+- Mechanical Design Engineering
+- Lead by a team of scientists and skilled engineers, providing customers with designs that are solid, reliable and with little or no reworks required
+
+[slide7.xml]
+- Special Purpose Machines/Component Manufacturing/Mass Cooling Engineering
+- Intelligent machines and components that solve customers production or inspection requirements with high degree of reliability.
+
+[slide8.xml]
+- Intelligent
+- Control/Power Systems
+- Ultra low power FPGA, Microcontroller based platforms that solve complex control and power requirements for sensor based systems, control applications, computer vision systems and ML/AI integration
+
+[slide9.xml]
+- Industrial 4.0 Solutions
+- Sensor, IoT and Connectivity products and solutions for Industrial 4.0
+
+[slide10.xml]
+- OUR PRODUCTS
+
+[slide11.xml]
+- Partners û Component Manufacturing
+- VAISHNAVI ENGINEERING
+- Name Of Company
+- Nature of Work or products done for :-
+- M/s Kennametal India Ltd
+- Fixtures Plates, SPM fixtures, Spindle Items, Feed drives, Bearing Housings, Brackets, Weldments, Fixture Plate-deep drilling, Gauges, adaptors, Shafts &amp; Draw bar . ( accuracy from 0.002 to 0.01), Guide Bush, Cartridges-Tip seat, Flanges etc..
+- M/s Saint Gobain Seva Engineering Pvt Ltd
+- All types of parts like shafts, bearing shafts, change plates, weldments, brackets Bearing Housings used in Glass making machines
+- M/s Weir minerals India Pvt Ltd
+- Weir Rings, Balance Drum Bush, Oil thrower, Ring Nuts, Thrust collar.
+- List of our Reputed customers &amp; nature of work done :
+- Our Machinery details:
+- Production Machine with Specification
+- Make &amp; year
+- Machine size
+- No of machines
+- CNC Turning Center-1
+- Make 2011
+- Dia 200x500
+- 01
+- Vmc CNC
+- Make 2024
+- 1880x900
+- 01
+- VMC (CNC)-1
+- Make 2015
+- 850x400
+- 01
+- VMC (CNC)-2
+- Make 2016
+- 1000x500
+- 01
+- VMC (CNC)-3
+- Make 2019
+- 1200x600
+- 01
+- Kent Make Surface Grinding
+- Make /2015
+- 800x400
+- 01
+- Cylindrical Grinding Machine
+- Micromatic
+- 02
+- Surface Grinding KENT Taiwan
+- KENT
+- 400mmx800
+- 01
+- Surface Grinding Machine
+- Johnshipman
+- Length 600mm, width 300mm, Height 250mm
+- 01
+- Vertical/Horizontal Milling machine
+- BFW
+- Size No 1/2
+- 03
+- Manford DRO Milling
+- Manford
+- 300 x 800 x 300 (wxLxh )
+- 01
+- Lathe
+- Kirloskar
+- Size No1 &amp; 2
+- 01
+- Lathe
+- Shabari
+- Size No1
+- 01
+- Drilling Machine
+- 03
+- Details of  Instruments :
+- Vaishnavi
+- Engineering.
+- Tool Room Instrument details
+- Quantity
+- Surface Table with 0.004 grade
+- 02 nos
+- Trimos 600
+- 01 nos
+- Out Side Micro Meters 0-25, 25-50, 50-75, 75-100, 100-125, 150-300
+- 02
+- Flange Micro meter 100-125, 125-100
+- 01
+- Depth Micro meter up to 300
+- dia
+- 01
+- Stick Micro meter
+- 01
+- BoreGuage
+- 0-10, 10-18,
+- 18-36, 36-60, 50-150
+- 01, 02, 03, 02, 02
+- Slip
+- Guages
+- + (carbide)
+- 01 set+01 set carbide
+- Plunger Dial 0.001 , 0.002,
+- 0.01
+- 02
+- Verniers
+- &amp; Digital
+- Verniers
+- , Depth
+- Verneirs
+- etc.
+- 14 nos
+- Magnetic V Blocks
+- 03
+- Non Magnetic V Blcok
+- 03
+- Height Guage
+- 02
+- Sign Bar
+- 01
+- Sign Table
+- 01
+- 2025
+- SPARSHTec
+- Automation Pvt. Ltd.
+- All Rights Reserved.
+
+[slide12.xml]
+- Overview
+- Capabilities
+- Aerospace structural design &amp; development
+- Static, fatigue &amp; damage tolerance analysis
+- Metallic &amp; composite structures
+- Weight &amp; cost optimization
+- DFMA û design for manufacturability &amp; assembly
+- Expertise
+- CAD: CATIA V5, NX, Creo
+- Analysis: ANSYS, NASTRAN / PATRAN, ABAQUS
+- Materials: Aluminium, Titanium, CFRP, GFRP
+- Manufacturing: Machining, sheet metal, composites
+- PLM: Teamcenter / ENOVIA / Windchill
+- Standards
+- FAR / CS-23 &amp; CS-25
+- AS9100 / NADCAP (awareness)
+- MMPDS material allowable
+- GD&amp;T û ASME Y14.5
+- FAI, MRB &amp; change management
+
+[slide13.xml]
+- Aerospace Engineering Excellence
+- Delivering compliant, optimized structural solutions from design through certification
+- Primary Structure Design
+- Wing, fuselage &amp; empennage development using CATIA V5; FAR/CS-25 compliant
+- Structural Analysis
+- Static, fatigue &amp; damage tolerance using ANSYS/NASTRAN; certification support
+- Composite Development
+- CFRP design, ply layup definition &amp; manufacturing coordination
+- DFMA &amp; Assembly
+- Tolerance analysis, shop-floor support, FAI &amp; MRB closure
+- PLM &amp; Change Control
+- ECR/ECO management, configuration control via Teamcenter/ENOVIA
+- UAV &amp; Defense
+- Lightweight design, rapid development &amp; validation for defense platforms
+
+[slide14.xml]
+- Delivering Measurable Value
+- Faster Turnaround
+- Accelerated design &amp; analysis cycles
+- First-Time-Right
+- Aerospace-compliant quality standards
+- Optimized Solutions
+- Weight, cost &amp; manufacturability improvements
+- Risk Reduction
+- Lower development &amp; certification risk
+- Flexible Engagement
+- Dedicated engineer or module ownership
+- Onsite, offshore or hybrid support
+- Project-based or long-term partnerships
+- Seamless client team coordination
+
+[slide16.xml]
+- Praveen RS
+- Director
+- 25 years of experience in the semiconductor industry and an avid technologist and entrepreneur.
+- Worked on multiple SoCs from product definition to production, in domains like Ethernet Switches, USB Data and Power, PCIe and Radar Signal Processing
+- Dr. P. R. Subramanya
+- Director
+- Ph.D
+- in Computational Complexity Theory from IISc, Bengaluru. Has over 25 years of experience as Programmer, Solution Architect, Product Manager, Technologist, Innovator. Algorithms and programming are his passions
+- Harsh Saxena
+- Director
+- 27 years of experience in the marine engineering industry and an avid technologist.
+- Worked on handling multiple types of ships as the engineering head. Responsible for maintenance and up gradation of ships
+- AshokKumar GP
+- Design Head,
+- Electronics
+- He is responsible for Product Design, Development and Manufacturing. Ashok brings rich experience in the fields of Electronics, System Software and Industrial Design
+- Supreeth N
+- Design Head,
+- Mechanical
+- 20 years of experience in mechanical design, automation systems, and product development has shaped
+- SparshTecÆs
+- core philosophy ù combining creativity with engineering precision.
+- Raghavendra G V
+- Design Head, Automation &amp; Large Scale Cooling
+- 25 years of experience in mass cooling systems and design automation. Worked in various companies in UAE in district cooling projects
+- Dr.Santhakumar
+- Design Consultant,
+- Mechanical Engineering
+- 20 years of experience in field robotics, mobile manipulators and under water
+- robitic
+- systems. Is also working on automated systems and autonomous vehicles
+
+[slide17.xml]
+- Thank You
